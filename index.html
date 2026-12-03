@@ -17,5 +17,13 @@
         });
     </script>
 </body>
+<p>Nous repondons a toute vos question sur nos formation.</p>
+<button id="tarifs">Voir les tarifs</button>
+<p id="prix"></p>
 
+<script>
+    document.getElementByID("tarifs").addEventListener("click", () => {
+        document.getElementById("prix").textContent = "Formation : 500 €";
+    });
+</script>
 </html>
